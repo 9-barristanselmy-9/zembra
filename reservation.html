@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Réservation - Zembra Rent A Car</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Réservation</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="voiture.html">Nos Voitures</a>
+    <a href="reservation.html">Réserver</a>
+    <a href="tva.html">Calcul TVA</a>
+    <a href="contact.html">Contact</a>
+    <a href="fiche.html">fiche</a>
+    <a href="retour.html">retour</a>
+  </nav>
+
+  <div class="container">
+    <div class="form-box">
+      <h2>Formulaire de réservation</h2>
+      <form id="formReservation" method="post" action="ajouter_reservation.php">
+        <label>Nom et Prénom :</label>
+        <input type="text" id="nom" required>
+
+        <label>CIN ou Passeport :</label>
+        <input type="text" id="cin" required>
+
+        <label>Téléphone :</label>
+        <input type="tel" id="telephone" placeholder="+216 ..." required>
+
+        <label>Prix par jour (DT) :</label>
+        <input type="number" id="prixJour" step="0.01" required>
+
+        <label>Voiture :</label>
+        <select id="voiture">
+          <option>Kia Picanto</option>
+          <option>Renault Clio</option>
+          <option>Dacia sandero</option>
+          <option>Hyundai i10</option>
+          <option>Hyundai i20</option>
+          <option>seat ibiza</option>
+          <option>kia rio</option>
+          <option>Kia stonic</option>
+          <option>suzuki swift</option>
+          <option>suzuki dzire</option>
+          <option>volkswagen virtus</option>
+          <option>mg 3</option>
+        </select>
+        <label>Immatriculation :</label>
+        <input type="text" id="immatricule" placeholder="Ex: 123 TU 4567" pattern="\d{3}\sTU\s\d{4}" title="Format: 123 TU 4567" required>
+
+        <label>Date début :</label>
+        <input type="date" id="dateDebut" required>
+
+        <label>Date fin :</label>
+        <input type="date" id="dateFin" required>
+
+        <button type="submit">Envoyer la réservation</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 STE Zembra Rent A Car
+  </footer>
+</body>
+</html>

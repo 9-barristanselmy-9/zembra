@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>STE Zembra Rent A Car - Accueil</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* RESET */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI', Arial, sans-serif; background:#f4f4f9; color:#333; line-height:1.6; }
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg,#003366,#0055a5);
+  color:white;
+  padding:40px 20px;
+  text-align:center;
+  border-bottom:4px solid #ffcc00;
+}
+header h1 { font-size:2.5rem; margin-bottom:10px; }
+header p { font-size:1.2rem; }
+
+/* NAVIGATION */
+nav {
+  background:#0055a5;
+  padding:12px;
+  text-align:center;
+  position:sticky;
+  top:0; z-index:1000;
+}
+nav a { color:white; margin:0 12px; text-decoration:none; font-weight:600; transition:color 0.3s ease; }
+nav a:hover { color:#ffcc00; }
+
+/* HERO */
+.hero {
+  background: url('12.jpg') center/cover no-repeat;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+  position:relative;
+}
+.hero::after {
+  content:'';
+  position:absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.4);
+}
+.hero-content {
+  position:relative;
+  max-width:900px;
+  margin:auto;
+}
+.hero h2 { font-size:2rem; margin-bottom:20px; }
+.hero p { font-size:1.2rem; margin-bottom:30px; }
+
+/* BOUTONS CTA */
+.btn-supp {
+  background:#2196F3; color:#fff; padding:12px 25px; border:none; border-radius:8px;
+  cursor:pointer; text-decoration:none; font-weight:600; transition:all 0.3s ease;
+}
+.btn-supp:hover { background:#1976D2; transform:translateY(-3px); }
+
+/* CONTENEUR */
+.container { max-width:1200px; margin:auto; padding:40px 20px; }
+
+/* SERVICES */
+.services {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  margin-top:20px;
+}
+.service-card {
+  background:#fff;
+  border-radius:15px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover { transform:translateY(-10px); box-shadow:0 8px 25px rgba(0,0,0,0.15); }
+.service-card img { width:100%; height:200px; object-fit:cover; border-radius:12px; margin-bottom:15px; }
+.service-card h3 { color:#003366; margin-bottom:10px; }
+
+/* AVANTAGES */
+.avantages ul {
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+.avantages li {
+  background:#fff;
+  padding:15px 20px;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  font-weight:600;
+}
+
+/* CONTACT HOME */
+.contact-home { text-align:center; margin-top:40px; }
+.contact-home p { margin-bottom:20px; font-size:1.1rem; }
+
+/* FOOTER */
+footer { background:#003366; color:white; text-align:center; padding:20px; margin-top:60px; }
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  header h1{ font-size:2rem; }
+  .hero h2{ font-size:1.6rem; }
+  nav a{ margin:6px; font-size:14px; }
+  .service-card img{ height:180px; }
+}
+@media(max-width:480px){
+  .hero{ padding:50px 10px; }
+  .container{ padding:20px 10px; }
+  .service-card img{ height:150px; }
+}
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1> STE Zembra Rent A Car</h1>
+    <p>Votre partenaire mobilité en Tunisie</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="voiture.html">Nos Voitures</a>
+    <a href="reservation.html">Réserver</a>
+    <a href="tva.html">Calcul TVA</a>
+    <a href="contact.html">Contact</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="retour.html">Retour</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Location de voitures à Zarzis, Djerba, Tunis et partout en Tunisie</h2>
+      <p>Choisissez parmi une large gamme de véhicules récents et profitez d’un service professionnel, fiable et rapide.</p>
+      
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="container">
+    <h2>🚘 Nos Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <img src="loca.jpg" alt="Location de voiture">
+        <h3>Location de voiture</h3>
+        <p>Voitures économiques, SUV et berlines pour vos déplacements en toute liberté.</p>
+      </div>
+      <div class="service-card">
+        <img src="avec.jpg" alt="Location avec chauffeur">
+        <h3>Location avec chauffeur</h3>
+        <p>Un chauffeur professionnel pour vos trajets d’affaires ou vos déplacements privés.</p>
+      </div>
+      <div class="service-card">
+        <img src="transfert.jpg" alt="Transfert aéroport">
+        <h3>Transfert aéroport</h3>
+        <p>Voyagez l’esprit tranquille grâce à notre service de transfert vers tous les aéroports.</p>
+      </div>
+      <div class="service-card">
+        <img src="ass.png" alt="Assistance">
+        <h3>Assistance 24/7</h3>
+        <p>Support client et assistance routière disponibles à tout moment, partout en Tunisie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVANTAGES -->
+  <section class="container avantages">
+    <h2> Pourquoi nous choisir ?</h2>
+    <ul>
+      <li>✔️ Flotte de véhicules récents et bien entretenus</li>
+      <li>✔️ Tarifs compétitifs et transparents</li>
+      <li>✔️ Service client disponible 24h/24 et 7j/7</li>
+      <li>✔️ Réservation simple et rapide en ligne</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="container contact-home">
+    <h2>📞 Contactez-nous</h2>
+    <p>Besoin d’un devis ou d’une information ?</p>
+    <a href="contact.html" class="btn-supp">✉️ Envoyer un message</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 STE Zembra Rent A Car - Tous droits réservés
+  </footer>
+</body>
+</html>

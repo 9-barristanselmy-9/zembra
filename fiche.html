@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fiche des réservations</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background: #f0f0f0;
+    }
+    button {
+      margin: 2px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fiche des réservations</h1>
+  </header>
+
+  <nav>
+     <a href="index.html">Accueil</a>
+    <a href="voiture.html">Nos Voitures</a>
+    <a href="reservation.html">Réserver</a>
+    <a href="tva.html">Calcul TVA</a>
+    <a href="contact.html">Contact</a>
+    <a href="fiche.html">Fiche</a>
+    <a href="retour.html">Retour</a>
+  </nav>
+
+  <div class="container">
+    <table id="tableReservations">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>CIN/Passeport</th>
+          <th>Téléphone</th>
+          <th>Voiture</th>
+          <th>Immatricule</th>
+          <th>Date début</th>
+          <th>Date fin</th>
+          <th>Jours</th>
+          <th>Total (DT)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Les réservations vont s'afficher ici -->
+      </tbody>
+    </table>
+  </div>
+
+
+
+  <footer>
+    &copy; 2025 STE Zembra Rent A Car
+  </footer>
+</body>
+</html>
